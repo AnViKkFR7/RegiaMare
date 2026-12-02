@@ -51,7 +51,7 @@ export default function Footer({ language }: FooterProps) {
               <a href="mailto:info@regiamare.com">info@regiamare.com</a>
               <a href="tel:+34669887791">+34 669 887 791</a>
               <a
-                href="https://www.google.com/maps/place/Carrer+d'Antoni+Gaud%C3%AD,+18,+08870+Sitges,+Barcelona"
+                href="https://www.google.com/maps/search/?api=1&query=Regia+Mare+Properties+Carrer+d%27Antoni+Gaud%C3%AD+18+Sitges"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ color: 'inherit', textDecoration: 'none', display: 'block', marginBottom: 4 }}
